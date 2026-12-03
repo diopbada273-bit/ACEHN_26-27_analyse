@@ -1,0 +1,4 @@
+Horodateur,Pseudo du répondant ,Code de la tâche (ex. X5),Description de la tâche,  Aimez-vous cette tâche ?  ,  Fréquence  ,  Avez-vous tendance à repousser cette tâche ?  ,  Cette tâche est-elle obligatoire ?  ,  Caractéristiques de la tâche  ,  Temps consacré à cette tâche  ,Coût financier de cette tâche 
+03/12/2026 09:47:14,BD,T14,Organiser mon temps entre les études et le travail de nuit,Je n'aime pas,Régulièrement,Non,Obligatoire,Nécessaire mais fastidieuse,5,1
+03/12/2026 09:50:47,BD,T11,Chercher des offres de stage tous les jours,J'aime,Régulièrement,Oui,Optionnelle,"Fondamentale dans mon domaine, Nécessaire mais fastidieuse",4,1
+03/12/2026 09:52:47,BD,T07,Apprendre l'analyse de réseau avec Python,J'aime,Parfois,Oui,Optionnelle,Signe d'expertise,3,1
